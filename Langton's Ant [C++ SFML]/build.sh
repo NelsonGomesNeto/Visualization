@@ -1,1 +1,1 @@
-g++ code.cpp -o p -std=c++23 -lsfml-graphics -lsfml-window -lsfml-system
+g++ code.cpp -o p -std=c++23 -lsfml-graphics -lsfml-window -lsfml-system -O2
